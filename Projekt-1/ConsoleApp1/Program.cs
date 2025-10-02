@@ -416,4 +416,4 @@ while (true)
     }
 
     int total = min + max;
-    Console.WriteLine($"Min: {min}, Max: {max}, Totalt: {total}");
+    Console.WriteLine($"Min: {min}, Max: {max}, Totalt {total}");
